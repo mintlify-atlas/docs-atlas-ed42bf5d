@@ -1,122 +1,139 @@
 {
   "$schema": "https://mintlify.com/docs.json",
+  "name": "Cal.com",
   "theme": "mint",
-  "name": "Mint Starter Kit",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#949c9c",
+    "light": "#303136",
+    "dark": "#d5d5d8"
   },
-  "favicon": "/favicon.svg",
+  "favicon": "https://media.brand.dev/f414b21e-e5c4-42d9-89f0-2fb0fe29844f.png",
+  "logo": {
+    "light": "https://media.brand.dev/04cc5f1c-48eb-49ce-b264-b047b420a8d9.svg",
+    "dark": "https://media.brand.dev/04cc5f1c-48eb-49ce-b264-b047b420a8d9.svg"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/calcom/cal.com"
+    }
+  },
+  "footer": {
+    "socials": {
+      "github": "https://github.com/calcom/cal.com",
+      "twitter": "https://twitter.com/calcom",
+      "linkedin": "https://www.linkedin.com/company/cal-com"
+    }
+  },
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
+        "tab": "Documentation",
         "groups": [
           {
-            "group": "Getting started",
+            "group": "Get Started",
             "pages": [
-              "index",
+              "introduction",
               "quickstart",
-              "development"
+              "installation"
             ]
           },
           {
-            "group": "Customization",
+            "group": "Core Features",
             "pages": [
-              "essentials/settings",
-              "essentials/navigation"
+              "features/event-types",
+              "features/bookings",
+              "features/calendars",
+              "features/availability",
+              "features/teams",
+              "features/workflows",
+              "features/routing-forms"
             ]
           },
           {
-            "group": "Writing content",
+            "group": "Integrations",
             "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
+              "integrations/overview",
+              "integrations/calendar-apps",
+              "integrations/video-conferencing",
+              "integrations/payment-apps",
+              "integrations/app-store"
             ]
           },
           {
-            "group": "AI tools",
+            "group": "Embedding",
             "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
+              "embed/overview",
+              "embed/embed-react",
+              "embed/embed-snippet",
+              "embed/customization"
+            ]
+          },
+          {
+            "group": "Self-Hosting",
+            "pages": [
+              "self-hosting/deployment",
+              "self-hosting/configuration",
+              "self-hosting/database",
+              "self-hosting/docker"
+            ]
+          },
+          {
+            "group": "Enterprise",
+            "pages": [
+              "enterprise/organizations",
+              "enterprise/sso",
+              "enterprise/saml",
+              "enterprise/scim",
+              "enterprise/billing"
             ]
           }
         ]
       },
       {
-        "tab": "API reference",
+        "tab": "Developer",
         "groups": [
           {
-            "group": "API documentation",
+            "group": "Platform API",
             "pages": [
-              "api-reference/introduction"
+              "api/introduction",
+              "api/authentication",
+              "api/oauth",
+              "api/rate-limits",
+              "api/webhooks"
             ]
           },
           {
-            "group": "Endpoint examples",
+            "group": "API Reference",
             "pages": [
-              "api-reference/endpoint/get",
-              "api-reference/endpoint/create",
-              "api-reference/endpoint/delete",
-              "api-reference/endpoint/webhook"
+              "api-reference/bookings",
+              "api-reference/event-types",
+              "api-reference/users",
+              "api-reference/teams",
+              "api-reference/availability",
+              "api-reference/schedules"
+            ]
+          },
+          {
+            "group": "Building Apps",
+            "pages": [
+              "developers/apps/overview",
+              "developers/apps/build-an-app",
+              "developers/apps/app-store-cli",
+              "developers/apps/app-types"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "developers/contributing/setup",
+              "developers/contributing/architecture",
+              "developers/contributing/guidelines",
+              "developers/contributing/testing"
             ]
           }
         ]
       }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
-  "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
-  },
-  "navbar": {
-    "links": [
-      {
-        "label": "Support",
-        "href": "mailto:hi@mintlify.com"
-      }
-    ],
-    "primary": {
-      "type": "button",
-      "label": "Dashboard",
-      "href": "https://dashboard.mintlify.com"
-    }
-  },
-  "contextual": {
-    "options": [
-     "copy",
-     "view",
-     "chatgpt",
-     "claude",
-     "perplexity",
-     "mcp",
-     "cursor",
-     "vscode"
-   ]
-  },
-  "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
+    ]
   }
 }
