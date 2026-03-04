@@ -1,0 +1,158 @@
+{
+  "projectType": "saas",
+  "projectName": "Cal.com",
+  "projectDescription": "Open-source scheduling infrastructure for absolutely everyone",
+  "theme": "mint",
+  "primaryColor": "#949c9c",
+  "lightColor": "#303136",
+  "darkColor": "#d5d5d8",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/event-types",
+              "features/bookings",
+              "features/calendars",
+              "features/availability",
+              "features/teams",
+              "features/workflows",
+              "features/routing-forms"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/overview",
+              "integrations/calendar-apps",
+              "integrations/video-conferencing",
+              "integrations/payment-apps",
+              "integrations/app-store"
+            ]
+          },
+          {
+            "group": "Embedding",
+            "pages": [
+              "embed/overview",
+              "embed/embed-react",
+              "embed/embed-snippet",
+              "embed/customization"
+            ]
+          },
+          {
+            "group": "Self-Hosting",
+            "pages": [
+              "self-hosting/deployment",
+              "self-hosting/configuration",
+              "self-hosting/database",
+              "self-hosting/docker"
+            ]
+          },
+          {
+            "group": "Enterprise",
+            "pages": [
+              "enterprise/organizations",
+              "enterprise/sso",
+              "enterprise/saml",
+              "enterprise/scim",
+              "enterprise/billing"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Developer",
+        "groups": [
+          {
+            "group": "Platform API",
+            "pages": [
+              "api/introduction",
+              "api/authentication",
+              "api/oauth",
+              "api/rate-limits",
+              "api/webhooks"
+            ]
+          },
+          {
+            "group": "API Reference",
+            "pages": [
+              "api-reference/bookings",
+              "api-reference/event-types",
+              "api-reference/users",
+              "api-reference/teams",
+              "api-reference/availability",
+              "api-reference/schedules"
+            ]
+          },
+          {
+            "group": "Building Apps",
+            "pages": [
+              "developers/apps/overview",
+              "developers/apps/build-an-app",
+              "developers/apps/app-store-cli",
+              "developers/apps/app-types"
+            ]
+          },
+          {
+            "group": "Contributing",
+            "pages": [
+              "developers/contributing/setup",
+              "developers/contributing/architecture",
+              "developers/contributing/guidelines",
+              "developers/contributing/testing"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Event type creation and scheduling",
+    "Team scheduling with round-robin and collective modes",
+    "Calendar synchronization across multiple providers",
+    "Video conferencing integrations (Zoom, Google Meet, etc.)",
+    "Workflow automation and reminders",
+    "Embeddable booking widgets",
+    "Payment processing with Stripe",
+    "App store with 100+ integrations",
+    "Webhooks and API access",
+    "Organizations and team management",
+    "SSO and SAML authentication",
+    "Routing forms for intelligent booking"
+  ],
+  "publicApiSurface": [
+    "POST /api/v2/bookings",
+    "GET /api/v2/bookings",
+    "PATCH /api/v2/bookings/:id",
+    "DELETE /api/v2/bookings/:id",
+    "POST /api/v2/event-types",
+    "GET /api/v2/event-types",
+    "PATCH /api/v2/event-types/:id",
+    "DELETE /api/v2/event-types/:id",
+    "GET /api/v2/users/me",
+    "PATCH /api/v2/users/me",
+    "GET /api/v2/teams",
+    "POST /api/v2/teams",
+    "GET /api/v2/availability",
+    "POST /api/v2/availability",
+    "GET /api/v2/schedules",
+    "POST /api/v2/schedules",
+    "POST /api/v2/oauth/authorize",
+    "POST /api/v2/oauth/token",
+    "POST /api/webhooks",
+    "@calcom/embed-react",
+    "@calcom/embed-core",
+    "Embed snippet (JavaScript)"
+  ]
+}
